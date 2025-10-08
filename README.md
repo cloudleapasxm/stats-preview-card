@@ -1,4 +1,4 @@
-![Stats Preview Card Component](https://github.com/catherineisonline/stats-preview-card-component-frontendmentor/blob/main/images/project-preview.png?raw=true)
+![Stats Preview Card Component](https://raw.githubusercontent.com/cloudleapasxm/stats-preview-card/refs/heads/main/images/project-preview.png)
 
 <h1 align="center">Stats Preview Card Component</h1>
 
@@ -42,3 +42,4 @@ The biggest challenge in this project was matching the image colors to the desig
 ## Acknowledgments
 
 A big thank you to anyone providing feedback on my [solution](https://www.frontendmentor.io/solutions/stats-preview-card-component-MZyZ0WWV2). It definitely helps to find new ways to code and find easier solutions!
+
